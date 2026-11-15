@@ -27,6 +27,7 @@
         <ul>
             <li><a href="<?= $link->url('home.index') ?>">Dashboard</a></li>
             <li><a href="<?= $link->url('workout.index') ?>">Tréning</a></li>
+            <li><a href="<?= e($link->url('workoutSet.index')) ?>">Série cvikov</a></li>
             <li><a href="#">Jedálniček</a></li>
             <li><a href="#">Katalóg cvikov</a></li>
             <li><a href="#">Merania a progres</a></li>
