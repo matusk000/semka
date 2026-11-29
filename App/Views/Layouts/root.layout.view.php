@@ -42,5 +42,6 @@
 </div>
 
 <footer>© 2026 Matúš Motyka</footer>
+<script src="<?= $link->asset('js/script.js') ?>" defer></script>
 </body>
 </html>
